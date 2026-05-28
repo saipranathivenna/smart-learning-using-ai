@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Smart Learning Using AI</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#f4f7ff;
+    color:#222;
+}
+
+/* HEADER */
+
+header{
+    background:#0038b8;
+    padding:15px 8%;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.logo{
+    color:white;
+    font-size:32px;
+    font-weight:bold;
+    line-height:1.3;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#ffd700;
+}
+
+/* HERO SECTION */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:90px 8%;
+    gap:40px;
+    flex-wrap:wrap;
+    background:white;
+}
+
+.hero-text{
+    flex:1;
+    min-width:300px;
+}
+
+.hero-text h1{
+    font-size:55px;
+    color:#0038b8;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:19px;
+    line-height:1.8;
+    color:#555;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#2f80ed;
+    color:white;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0038b8;
+}
+
+.hero-image{
+    flex:1;
+    text-align:center;
+}
+
+.hero-image img{
+    width:100%;
+    max-width:550px;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* SECTION */
+
+section{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:42px;
+    color:#0038b8;
+    margin-bottom:50px;
+}
+
+/* ABOUT */
+
+.about{
+    background:#f9fbff;
+}
+
+.about-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:40px;
+}
+
+.about-text p{
+    margin-bottom:20px;
+    line-height:1.8;
+    color:#555;
+    font-size:18px;
+}
+
+.diagram{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.diagram h3{
+    text-align:center;
+    color:#0038b8;
+    margin-bottom:20px;
+}
+
+.flow{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.box{
+    background:#2f80ed;
+    color:white;
+    padding:15px;
+    border-radius:10px;
+    text-align:center;
+    font-weight:bold;
+}
+
+/* FEATURES */
+
+.features-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.feature-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.feature-card:hover{
+    transform:translateY(-10px);
+}
+
+.feature-card h3{
+    color:#0038b8;
+    margin-bottom:15px;
+}
+
+.feature-card p{
+    line-height:1.8;
+    color:#555;
+}
+
+/* SERVICES */
+
+.services{
+    background:white;
+}
+
+.service-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.service-box{
+    background:#f4f7ff;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.service-box h3{
+    margin-bottom:15px;
+    color:#0038b8;
+}
+
+/* ASSIGNMENTS */
+
+.assignments{
+    background:#f9fbff;
+}
+
+.assignment-box{
+    background:white;
+    padding:30px;
+    margin-bottom:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.assignment-box h3{
+    color:#0038b8;
+    margin-bottom:20px;
+}
+
+.question{
+    background:#f4f7ff;
+    padding:15px;
+    margin:15px 0;
+    border-left:5px solid #2f80ed;
+    border-radius:10px;
+}
+
+.answer{
+    color:green;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+/* REVIEWS */
+
+.reviews{
+    background:white;
+}
+
+.review-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.review{
+    background:#f4f7ff;
+    padding:30px;
+    border-radius:15px;
+}
+
+.review h4{
+    color:#0038b8;
+    margin-top:15px;
+}
+
+/* CONTACT */
+
+.contact{
+    background:#f9fbff;
+}
+
+.contact-form{
+    max-width:600px;
+    margin:auto;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:none;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.contact-form button{
+    padding:15px 30px;
+    border:none;
+    background:#2f80ed;
+    color:white;
+    border-radius:10px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.contact-form button:hover{
+    background:#0038b8;
+}
+
+/* FOOTER */
+
+footer{
+    background:#0038b8;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero-text h1{
+    font-size:40px;
+}
+
+.logo{
+    margin-bottom:15px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="navbar">
+
+<div class="logo">
+Smart Learning <br> Using AI
+</div>
+
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#assignments">Assignments</a></li>
+<li><a href="#reviews">Reviews</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+</div>
+
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+
+<div class="hero-text">
+
+<h1>
+Smart Learning Platform for School Students
+</h1>
+
+<p>
+Smart Learning Using AI helps school students learn smarter through
+Artificial Intelligence technologies, personalized learning methods,
+interactive classes, smart assignments, and instant doubt clarification.
+</p>
+
+<p>
+Our mission is to make education more engaging, interactive,
+and accessible for every student through modern AI-based learning systems.
+</p>
+
+<a href="#about" class="btn">Explore More</a>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=80" alt="School Students Learning">
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<h2 class="section-title">About Our Platform</h2>
+
+<div class="about-container">
+
+<div class="about-text">
+
+<p>
+Smart Learning Using AI combines education and technology to create
+an intelligent learning environment for school students and teachers.
+</p>
+
+<p>
+Students can attend online classes, complete assignments,
+participate in quizzes, and get AI-generated solutions instantly.
+</p>
+
+<p>
+Teachers can track student progress, monitor attendance,
+and provide personalized guidance using smart AI tools.
+</p>
+
+<p>
+The AI system identifies weak subjects and recommends
+practice materials, quizzes, and revision tasks automatically.
+</p>
+
+</div>
+
+<div class="diagram">
+
+<h3>AI Learning Process</h3>
+
+<div class="flow">
+
+<div class="box">Student Registration</div>
+<div class="box">AI Performance Analysis</div>
+<div class="box">Smart Recommendations</div>
+<div class="box">Online Classes</div>
+<div class="box">Assignments & Quizzes</div>
+<div class="box">AI Evaluation</div>
+<div class="box">Performance Improvement</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section id="features">
+
+<h2 class="section-title">Platform Features</h2>
+
+<div class="features-container">
+
+<div class="feature-card">
+<h3>AI Personalized Learning</h3>
+<p>
+Customized learning plans based on each student's performance.
+</p>
+</div>
+
+<div class="feature-card">
+<h3>24/7 Doubt Clarification</h3>
+<p>
+Students can ask doubts anytime and receive instant AI solutions.
+</p>
+</div>
+
+<div class="feature-card">
+<h3>Smart Attendance</h3>
+<p>
+Automatic attendance tracking through smart classroom systems.
+</p>
+</div>
+
+<div class="feature-card">
+<h3>Interactive Classes</h3>
+<p>
+Live online classes with video lectures and interactive learning.
+</p>
+</div>
+
+<div class="feature-card">
+<h3>AI Assignments</h3>
+<p>
+Generate quizzes, assignments, and project ideas using AI.
+</p>
+</div>
+
+<div class="feature-card">
+<h3>Progress Reports</h3>
+<p>
+Detailed analytics and student performance tracking for parents and teachers.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services" id="services">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="service-container">
+
+<div class="service-box">
+<h3>Online Courses</h3>
+<p>Professional online learning programs for students.</p>
+</div>
+
+<div class="service-box">
+<h3>Project Guidance</h3>
+<p>AI assistance for assignments and school projects.</p>
+</div>
+
+<div class="service-box">
+<h3>Career Support</h3>
+<p>Career guidance and skill development recommendations.</p>
+</div>
+
+<div class="service-box">
+<h3>Smart Testing</h3>
+<p>AI-generated mock tests and exam preparation support.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- ASSIGNMENTS -->
+
+<section class="assignments" id="assignments">
+
+<h2 class="section-title">Assignments & AI Solutions</h2>
+
+<div class="assignment-box">
+
+<h3>Mathematics Assignment</h3>
+
+<div class="question">
+Q1: Solve 25 + 15 × 2
+</div>
+
+<p class="answer">Answer: 55</p>
+
+<div class="question">
+Q2: Find the square root of 169
+</div>
+
+<p class="answer">Answer: 13</p>
+
+</div>
+
+<div class="assignment-box">
+
+<h3>Science Assignment</h3>
+
+<div class="question">
+Q1: Define Artificial Intelligence.
+</div>
+
+<p class="answer">
+Artificial Intelligence is the simulation of human intelligence in machines.
+</p>
+
+</div>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section class="reviews" id="reviews">
+
+<h2 class="section-title">Student Reviews</h2>
+
+<div class="review-container">
+
+<div class="review">
+<p>
+"This platform improved my learning and exam scores."
+</p>
+<h4>- Rahul</h4>
+</div>
+
+<div class="review">
+<p>
+"The AI doubt clarification system is very useful."
+</p>
+<h4>- Sneha</h4>
+</div>
+
+<div class="review">
+<p>
+"I love the smart learning recommendations."
+</p>
+<h4>- Priya</h4>
+</div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact-form">
+
+<input type="text" placeholder="Enter Your Name">
+
+<input type="email" placeholder="Enter Your Email">
+
+<textarea rows="5" placeholder="Enter Your Message"></textarea>
+
+<button>Send Message</button>
+
+<br><br>
+
+<h3 style="color:#0038b8;">Smart Learning Using AI</h3>
+
+<p style="margin-top:15px; font-size:18px;">
+📧 Email: smartlearning@gmail.com
+</p>
+
+<p style="font-size:18px;">
+📍 Location: Vijayawada, Andhra Pradesh
+</p>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+© 2026 Smart Learning Using AI | All Rights Reserved
+</p>
+
+</footer>
+
+</body>
+</html>
